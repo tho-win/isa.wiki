@@ -5,5 +5,5 @@
 * [Project Architecture](https://github.com/tho-win/isa/wiki/Project-Architecture)
 
 **Articles**
-* [User Stories](https://github.com/tho-win/isa/wiki/Project-3:-User-Stories)
+* [User Stories](https://github.com/tho-win/isa/wiki/User-Stories)
 * [Why Use Docker](https://github.com/tho-win/isa/wiki/Why-Use-Docker)
