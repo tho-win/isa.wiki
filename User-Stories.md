@@ -5,5 +5,7 @@
 3. **Invite a Friend**: I love my app so I want to invite a friend. I click on my settings tab and go click invite a friend. I have the option to invite them with a referral link on email or via text message. 
 4. **Add a Payment Method**: I don't want to put in a payment method every time I buy a swipe so I go and vault it a single time so I can have it there saved forever. 
 5. **Switching between buying and selling swipes**: I was originally selling swipes but ran out so now I need to buy them. I need to be able to switch between types of users. 
-6. **Login with Google One tap**: I want to sign into an app but don't want to remmeber 50-million passwords. Consequently, I can sign in one tap with my Google account for easy access. 
-7. **Sign Out**: My friend wants to use their swipes account but their phone died. I log out so they can sign in and see all of their account information and their vaulted credit card. 
+6. **Sign up**: I want to create an account so I can buy swipe as well as create a listing. 
+7. **Login**: I want to sign into an app but don't want to remmeber 50-million passwords. Consequently, I can sign in one tap with my Google account for easy access. 
+8. **Sign Out**: My friend wants to use their swipes account but their phone died. I log out so they can sign in and see all of their account information and their vaulted credit card. 
+9. **Create a listing**: I want to be able to create a listing to sell my extra swipes.
