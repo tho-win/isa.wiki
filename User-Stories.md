@@ -9,3 +9,5 @@
 7. **Login**: I want to sign into an app but don't want to remmeber 50-million passwords. Consequently, I can sign in one tap with my Google account for easy access. 
 8. **Sign Out**: My friend wants to use their swipes account but their phone died. I log out so they can sign in and see all of their account information and their vaulted credit card. 
 9. **Create a listing**: I want to be able to create a listing to sell my extra swipes.
+10. **View and update profile**: Users should be able to view their profiles, which contain their basic information such as phone number and computing id. Also, users should be able to update these info as they deem necessary.
+11. **Search results**: Users should be able to search listings based on entered queries.
