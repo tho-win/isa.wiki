@@ -43,6 +43,13 @@ After setting this up we observed the requests on the Table Listener and saw tha
 
 ![Preliminary Results](https://github.com/eriktoor/images/blob/master/isa/HTTPResultTable.JPG)
 
-To get more insight we observed the graph function to understand the speed at which these requests were changing at over time and as we looped in more requests. 
+To get more insight we observed the graph function to understand the speed at which these requests were changing at over time and as we looped in more requests. The graph is really helpful in understanding the mean, deviation, and throughput of our requests. 
 
+![Graph Results](https://github.com/eriktoor/images/blob/master/isa/graphResults.JPG)
+
+## Final thoughts and comments 
+
+As added more requests, we saw a positive correlation between the requests, throughput, and average deviation. Consequently, this means that our web layer was meeting the demand required but that it had a strain on it from the load that was being put on it. If you look at the Graph Results above it shows that as we scaled from no input to 20 threads ramping up over 1 second with 10 loops that the latency and deviation vastly increased which makes sense as this is a larger load than a single request. 
+
+In the future I would be really interested to do much larger load testing with container orchestration services or autoscaling groups to understand how quickly containers can be added or removed and what cost this would create on cloud hosting services. 
 
