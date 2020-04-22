@@ -7,3 +7,5 @@
 **Articles**
 * [User Stories](https://github.com/tho-win/isa/wiki/User-Stories)
 * [Why Use Docker](https://github.com/tho-win/isa/wiki/Why-Use-Docker)
+* [Hosting with Digital Ocean](https://github.com/tho-win/isa/wiki/digital-ocean-hosting)
+* [Performance Testing with Apache JMeter](https://github.com/tho-win/isa/wiki/performance-testing-with-jmeter)
