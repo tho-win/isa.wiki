@@ -37,9 +37,11 @@ The Configuration element sets up default variables to be used later. If you wan
 
 In order to test, we set up a users thread group and began playing around with HTTP Requests on our Home and Login Pages. We originally set the number of Threads to 10, the Ramp Up Period to 1 second, and the Number of Loops to 5. 
 
-![Test Plan For Our JMeter Tests](https://github.com/eriktoor/images/blob/master/testPlan.JPG)
+![Test Plan For Our JMeter Tests](https://github.com/eriktoor/images/blob/master/isa/testPlan.JPG)
 
 After setting this up we observed the requests on the Table Listener and saw that our first requests were successful. 
 
 To get more insight we observed the graph function to understand the speed at which these requests were changing at over time and as we looped in more requests. 
+
+![Preliminary Results](https://github.com/eriktoor/images/blob/master/isa/HTTPResultTable.JPG)
 
