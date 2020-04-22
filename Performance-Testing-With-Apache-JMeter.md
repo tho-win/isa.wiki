@@ -35,5 +35,7 @@ The Configuration element sets up default variables to be used later. If you wan
 
 # How We Tested 
 
-In order to test, we 
+In order to test, we set up a users thread group and began playing around with HTTP Requests on our Home and Login Pages. We originally set the number of Threads to 10, the Ramp Up Period to 1 second, and the Number of Loops to 5. 
+
+
 
