@@ -32,3 +32,7 @@ Listeners allow you to view your data. You need Listeners to be able to see the 
 ## Configuration 
 
 The Configuration element sets up default variables to be used later. If you want to allow the script to login, you could create a login config file which allows you to sign in with the login config element. There are also other configurations like HTTP Requests and FTP Request Defaults. 
+
+# How We Tested 
+
+In order to test,
