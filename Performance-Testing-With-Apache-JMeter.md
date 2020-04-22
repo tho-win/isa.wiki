@@ -6,3 +6,29 @@ Setting up JMeter is really easy.
 3. Go into the ~/Apache-JMeter/bin and open up the executable 
 
 # Using Apache JMeter 
+There is a couple important concepts for JMeter.
+
+1. Thread Group
+2. Samplers
+3. Listeners 
+4. Configuration 
+
+## Thread Group
+
+Thread group allows you to set the number of threads for each group. This allows you to send
+1. A Certain Number of Threads 
+2. A Request Period 
+3. And a Loop Count
+For the requests that you will be making.  
+
+## Samplers 
+
+Samplers let you make certain types of requests with the Thread Group that they are under. Examples of requests include FTP, JDBC (Samples the Database), HTTP, BSF, Access Log (Read Access Logs and create HTTP Requests), and SMTP (Used to send email messages) Requests. 
+
+## Listeners 
+
+Listeners allow you to view your data. You need Listeners to be able to see the results of your samplers test. The ways that you can see your data is in a graph, table, tree, or log. 
+
+## Configuration 
+
+The Configuration element sets up default variables to be used later. If you want to allow the script to login, you could create a login config file which allows you to sign in with the login config element. There are also other configurations like HTTP Requests and FTP Request Defaults. 
