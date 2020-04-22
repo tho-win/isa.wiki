@@ -1,4 +1,4 @@
-# Downloading Apache JMeter 
+# Setting up Apache JMeter 
 Setting up JMeter is really easy. 
 
 1. Just go to the [Apache JMeter](https://jmeter.apache.org/download_jmeter.cgi) website and download the most up to date binary. 
