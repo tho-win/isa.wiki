@@ -35,4 +35,5 @@ The Configuration element sets up default variables to be used later. If you wan
 
 # How We Tested 
 
-In order to test,
+In order to test, we 
+
