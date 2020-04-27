@@ -12,5 +12,7 @@ After emailing Professor Pinckney to request an invite we got the invitation, we
 
 Then the steps to getting our site hosted included: 
 
-1. Step 1
-2. Step 2
+1. Create a Digitalocean droplet. It is important that we create an SSH key in our local machine and include it as SSH key for the droplet while creating so accessing it with SSH from local machine is easier.
+2. After the droplet is created and running, SSH into the VM to set up the ~cs4501/db folder and MySQL databases.
+3. Using SCP, transfer the source code into ~cs4501/app on the VM
+4. In the VM, deploy the application with docker-compose similar to deploying locally.
