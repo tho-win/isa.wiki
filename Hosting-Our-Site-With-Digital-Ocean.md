@@ -17,5 +17,6 @@ Then the steps to getting our site hosted included:
  - set up the ~cs4501/db folder and MySQL databases
  - install docker and docker-compose
 3. Using SCP, transfer the source code into ~cs4501/app on the VM
-4. For security reasons, set Debug=False in settings.py of all applications. In docker-compose.yml, remove the ports of web, exp and models containers and add "expose: "8000"" so that they can only be accessed by traffics from within the apps but not outside.
-5. In the VM, deploy the application with docker-compose similar to deploying locally.
+4. Added IP of the VM to allowed host in setting.py in web, exp and models.
+5. For security reasons, set Debug=False in settings.py of all applications. In docker-compose.yml, remove the ports of web, exp and models containers and add expose: "8000" so that they can only be accessed by traffics from within the apps but not outside. 
+6. In the VM, deploy the application with docker-compose similar to deploying locally.
